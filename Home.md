@@ -27,4 +27,4 @@ swGraphicAPI is set of libraries providing common interface for rendering and as
 
 ### ResourceManager
 
-- [ ] In Loader implementation realtive path is resolved realtive to loaded file path (not working directory)
+- [ ] In Loader implementation relative path is resolved relative to loaded file path (not working directory)
