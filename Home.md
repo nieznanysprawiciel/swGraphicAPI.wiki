@@ -47,3 +47,7 @@ swGraphicAPI is set of libraries providing common interface for rendering and as
     - [ ] Implement moving assets between cache levels based on usefulness estimation
     - [ ] Prefetching assets to cache (non generic)
     - [ ] Generic mechanisms for predictive prefetching
+    - [ ] Memory limits for caches.
+- [ ] Support for levels of details
+- [ ] Support for assets streaming (for example video)
+- [ ] Support for hot reload
