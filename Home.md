@@ -26,4 +26,5 @@ swGraphicAPI is set of libraries providing common interface for rendering and as
         - [ ] Save and load material shading model parameters without need of WrapperType
 
 ### ResourceManager
+
     - [ ] In Loader implementation realtive path is resolved realtive to loaded file path (not working directory)
