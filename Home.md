@@ -35,6 +35,7 @@ swGraphicAPI is set of libraries providing common interface for rendering and as
 - [ ] In Loader implementation relative path is resolved relative to loaded file path (not working directory)
 - [ ] LoadGenericFile - loads all assets that can be found in file. (Utility for editors)
 - [ ] PathsManager - find best matching alias. (Utility for editors)
+- [ ] Saving assets
 - [ ] Caching
     - [ ] Implement caching assets to common format for all possible caches implementations
     - [ ] Mechanisms for estimating asset usefulness in cache
